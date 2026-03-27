@@ -9,8 +9,6 @@
 
 |||
 |---|---|
-|Corp|OPTiM Corporation|
-|Department|DX Bisiness Development, Senior Engineer|
 |Age|29|
 |Field|IoT Development,Web Backend,Frontend,AWS Infrastructure|
 
